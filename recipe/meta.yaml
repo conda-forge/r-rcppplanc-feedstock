@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppplanc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   - url:
@@ -17,7 +17,7 @@ source:
   - path: Makevars.ucrt  # [win]
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
