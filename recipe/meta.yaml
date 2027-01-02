@@ -39,7 +39,7 @@ requirements:
     - {{ posix }}autoconf
     - {{ posix }}automake          # [not win]
     - {{ posix }}automake-wrapper  # [win]
-    - pkg-config
+    - pkgconf
     - highfive
     - {{ posix }}make
     - {{ posix }}coreutils         # [win]
